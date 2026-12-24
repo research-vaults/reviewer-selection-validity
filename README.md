@@ -2,15 +2,22 @@
 
 Analysis code and aggregate results for **The Selection-Target Problem in AI-Assisted Science: Reviewer Novelty and Later Scientific Uptake**.
 
-[Read the matching research draft (1 October 2026)](https://odysseus-personal-website.vercel.app/materials/papers/selection-target.pdf) | Code and aggregate-results release: **2 October 2026**
+Research draft: **1 October 2026** · Code and aggregate results: **2 October 2026**
 
-The study compares Technical Novelty and Significance (TNS), Empirical Novelty and Significance (ENS), and Recommendation scores with later citation uptake. In the corrected matched population, year-and-acceptance-adjusted correlation is .009 for TNS and .188 for ENS. We separately assess fixed-budget selection yield and sensitivity to missing citation outcomes. These observational analyses concern uptake, not intrinsic scientific value or the causal benefit of deploying a selector.
+**Do higher reviewer novelty scores identify papers that later attract more citations?** Among 3,443 matched papers, empirical novelty scores had a stronger association with later citation uptake than technical novelty scores.
+
+| Reviewer score | Rank correlation adjusted for year and acceptance |
+|---|---:|
+| Empirical Novelty and Significance (ENS) | 0.188 |
+| Technical Novelty and Significance (TNS) | 0.009 |
+
+The [results](RESULTS.md) also compare selection at a fixed reading budget and sensitivity to missing outcomes. Citation uptake measures attention, not intrinsic scientific value or the causal effect of deploying a selector.
 
 ## Version and scope
 
-The linked 19-page research draft incorporates the corrected analysis on **3,443** title-and-author-matched papers with all three reviewer scores and a **4,867**-paper score-observed population for missing-outcome bounds. It develops the earlier AI for Meta-Science workshop paper; it is not the original submitted workshop attachment or a main-track accepted paper. The earlier workshop snapshot used a 3,839-paper joint comparison and reported conditional TNS/ENS correlations of .017/.192. Those values are superseded here by .009/.188 on the corrected population. Do not mix the versions.
+This release corresponds to the corrected 19-page research draft. The joint comparison uses 3,443 papers matched by title and author with TNS, ENS and Recommendation scores. The missing-outcome analysis uses a broader pool of 4,867 papers. The earlier AI for Meta-Science workshop version used 3,839 papers and reported adjusted TNS and ENS correlations of 0.017 and 0.192. The estimates above supersede those results.
 
-The public PDF was checked on 2 October 2026: SHA-256 `51c76b7e04c24767294674ec9fcf9a2ca6d238810c73c53c519b57218ba128a4`. Its scientific text matches the 30 September corrected research manuscript. The external URL may later be updated; this date and hash identify the version corresponding to the released results.
+The [checksum manifest](MANIFEST_SHA256.json) identifies the code and results in this repository. The manuscript is not bundled here.
 
 ## Quick start
 
@@ -56,4 +63,4 @@ This compact release contains code and aggregate results, not the underlying dat
 
 ## Citation
 
-For scientific claims, cite the linked manuscript using its displayed bibliographic information and identify it as the **1 October 2026 research draft**, not the original workshop snapshot. For code, cite this repository URL, the **2 October 2026** release date and the commit used. The public paper link identifies the work; this repository is not an anonymous-review package.
+For scientific claims, cite *The Selection-Target Problem in AI-Assisted Science: Reviewer Novelty and Later Scientific Uptake* (research draft, 1 October 2026). For code and aggregate results, cite this repository, the 2 October 2026 release and the commit used.
